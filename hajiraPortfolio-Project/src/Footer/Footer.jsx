@@ -38,7 +38,16 @@ function Footer({ setActive, active }) {
                                 <i className="ri-copyright-line"></i>
                             </div>
                             <div className={styles.dev}>
-                                <p>Developed By <a href="https://creatorsblueprint.io" target="_blank" rel="noopener noreferrer">creatorsblueprint.io</a></p>
+                                <p style={{ opacity: 0.72 }}>
+                                    <a
+                                        href="https://daydream.ae"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        style={{ color: 'inherit', textDecoration: 'none' }}
+                                    >
+                                        Built by Daydream
+                                    </a>
+                                </p>
                             </div>
                         </div>
                     </div>
